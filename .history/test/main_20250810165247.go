@@ -1,0 +1,12 @@
+package main
+
+import "fmt"
+import "test/basecode"
+//导入自己项目下包下的go方法需要导入对应的包路径。
+/*
+其中go.mod文件夹下，存放了项目的module名字。module server。包目录开头要用module再
+
+*/
+func main() {
+	
+}

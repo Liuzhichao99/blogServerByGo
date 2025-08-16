@@ -1,0 +1,5 @@
+package basecode
+
+func () {
+	
+}

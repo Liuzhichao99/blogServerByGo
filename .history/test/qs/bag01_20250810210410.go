@@ -1,0 +1,31 @@
+import "fmt"
+
+
+type Operated struct {
+    // Row int //一维用不上这个
+    Column int
+}
+
+func Bag01() {
+	 
+    var (
+        max int
+        row int
+        )
+        
+    fmt.Scanf(&row,&max)
+
+    vv [row][2]int //体积和价值
+    ma [row]int//01矩阵，由于一个物品只有一个，就只是1维
+    re []Operated //记录要还原的
+    
+    for i := 0; i < row; i++ {
+        fmt.Scanf(&vv[row][0],&vv[row][1])//记录体积和价值
+    }
+    
+    for i := 0; i < row; i++ {
+        for j := 0; j < row; j++ {
+            append(re,)
+        }
+    }
+}
