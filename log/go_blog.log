@@ -522,3 +522,402 @@
 {"level":"INFO","time":"2025-08-16T14:23:04.483+0800","caller":"middleware/logger.go:36","msg":"/api/feedback/new","status":200,"method":"GET","path":"/api/feedback/new","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0025228}
 {"level":"INFO","time":"2025-08-16T14:23:04.489+0800","caller":"middleware/logger.go:36","msg":"/api/article/tags","status":200,"method":"GET","path":"/api/article/tags","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0056931}
 {"level":"INFO","time":"2025-08-16T14:23:04.506+0800","caller":"middleware/logger.go:36","msg":"/api/article/search","status":200,"method":"GET","path":"/api/article/search","query":"query=&category=&tag=&sort=&order=desc&page=1&page_size=10","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0315769}
+{"level":"INFO","time":"2025-08-16T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-16T15:00:00.0010274+08:00"]}
+{"level":"INFO","time":"2025-08-16T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T15:00:00.0010274+08:00","entry",1,"next","2025-08-16T16:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-16T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T15:00:00.0010274+08:00","entry",2,"next","2025-08-16T16:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-16T15:00:00.240+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-16T16:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-16T16:00:00.0001712+08:00"]}
+{"level":"INFO","time":"2025-08-16T16:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T16:00:00.0001712+08:00","entry",1,"next","2025-08-16T17:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-16T16:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T16:00:00.0001712+08:00","entry",2,"next","2025-08-16T17:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-16T16:00:00.229+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-16T17:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-16T17:00:00.0012504+08:00"]}
+{"level":"INFO","time":"2025-08-16T17:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T17:00:00.0012504+08:00","entry",1,"next","2025-08-16T18:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-16T17:00:00.003+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T17:00:00.0012504+08:00","entry",2,"next","2025-08-16T18:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-16T17:00:00.426+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-16T18:00:00.002+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-16T18:00:00.0022587+08:00"]}
+{"level":"INFO","time":"2025-08-16T18:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T18:00:00.0022587+08:00","entry",1,"next","2025-08-16T19:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-16T18:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T18:00:00.0022587+08:00","entry",2,"next","2025-08-16T19:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-16T18:00:00.226+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-16T19:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-16T19:00:00.0003437+08:00"]}
+{"level":"INFO","time":"2025-08-16T19:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T19:00:00.0003437+08:00","entry",1,"next","2025-08-16T20:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-16T19:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T19:00:00.0003437+08:00","entry",2,"next","2025-08-16T20:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-16T19:00:00.233+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-16T20:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-16T20:00:00.0005555+08:00"]}
+{"level":"INFO","time":"2025-08-16T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T20:00:00.0005555+08:00","entry",1,"next","2025-08-16T21:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-16T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T20:00:00.0005555+08:00","entry",2,"next","2025-08-16T21:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-16T20:00:00.237+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-16T21:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-16T21:00:00.0013789+08:00"]}
+{"level":"INFO","time":"2025-08-16T21:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T21:00:00.0013789+08:00","entry",1,"next","2025-08-16T22:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-16T21:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T21:00:00.0013789+08:00","entry",2,"next","2025-08-16T22:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-16T21:00:00.204+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-16T21:53:55.810+0800","caller":"middleware/logger.go:36","msg":"/api/website/footerLink","status":200,"method":"GET","path":"/api/website/footerLink","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0185885}
+{"level":"INFO","time":"2025-08-16T21:53:55.830+0800","caller":"middleware/logger.go:36","msg":"/api/website/news","status":200,"method":"GET","path":"/api/website/news","query":"source=baidu","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0522352}
+{"level":"INFO","time":"2025-08-16T21:53:55.840+0800","caller":"middleware/logger.go:36","msg":"/api/article/category","status":200,"method":"GET","path":"/api/article/category","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0494014}
+{"level":"INFO","time":"2025-08-16T21:53:55.844+0800","caller":"middleware/logger.go:36","msg":"/api/website/carousel","status":200,"method":"GET","path":"/api/website/carousel","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.1032134}
+{"level":"INFO","time":"2025-08-16T21:53:55.847+0800","caller":"middleware/logger.go:36","msg":"/api/advertisement/info","status":200,"method":"GET","path":"/api/advertisement/info","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0817988}
+{"level":"INFO","time":"2025-08-16T21:53:55.872+0800","caller":"middleware/logger.go:36","msg":"/api/article/tags","status":200,"method":"GET","path":"/api/article/tags","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0703918}
+{"level":"INFO","time":"2025-08-16T21:53:56.136+0800","caller":"middleware/logger.go:36","msg":"/api/website/calendar","status":200,"method":"GET","path":"/api/website/calendar","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0010489}
+{"level":"INFO","time":"2025-08-16T21:53:56.154+0800","caller":"middleware/logger.go:36","msg":"/api/comment/new","status":200,"method":"GET","path":"/api/comment/new","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0038288}
+{"level":"INFO","time":"2025-08-16T21:53:56.155+0800","caller":"middleware/logger.go:36","msg":"/api/feedback/new","status":200,"method":"GET","path":"/api/feedback/new","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0048884}
+{"level":"INFO","time":"2025-08-16T21:53:56.181+0800","caller":"middleware/logger.go:36","msg":"/api/article/tags","status":200,"method":"GET","path":"/api/article/tags","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0013248}
+{"level":"INFO","time":"2025-08-16T21:53:56.290+0800","caller":"middleware/logger.go:36","msg":"/api/article/search","status":200,"method":"GET","path":"/api/article/search","query":"query=&category=&tag=&sort=&order=desc&page=1&page_size=10","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.155474}
+{"level":"INFO","time":"2025-08-16T21:53:56.529+0800","caller":"middleware/logger.go:36","msg":"/uploads/image/ae313182dcfebb6435bbcf36b0de0820-20250728001344.jpg","status":200,"method":"GET","path":"/uploads/image/ae313182dcfebb6435bbcf36b0de0820-20250728001344.jpg","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0011102}
+{"level":"ERROR","time":"2025-08-16T21:53:59.466+0800","caller":"api/website.go:48","msg":"Failed to get news:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-16T21:53:59.468+0800","caller":"middleware/logger.go:36","msg":"/api/website/news","status":200,"method":"GET","path":"/api/website/news","query":"source=zhihu","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0975678}
+{"level":"INFO","time":"2025-08-16T21:54:04.151+0800","caller":"middleware/logger.go:36","msg":"/api/website/news","status":200,"method":"GET","path":"/api/website/news","query":"source=kuaishou","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":1.0159122}
+{"level":"INFO","time":"2025-08-16T21:54:04.409+0800","caller":"middleware/logger.go:36","msg":"/api/website/news","status":200,"method":"GET","path":"/api/website/news","query":"source=toutiao","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.2083665}
+{"level":"ERROR","time":"2025-08-16T21:54:05.175+0800","caller":"api/website.go:48","msg":"Failed to get news:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-16T21:54:05.175+0800","caller":"middleware/logger.go:36","msg":"/api/website/news","status":200,"method":"GET","path":"/api/website/news","query":"source=zhihu","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0529869}
+{"level":"INFO","time":"2025-08-16T21:54:09.987+0800","caller":"middleware/logger.go:36","msg":"/api/article/category","status":200,"method":"GET","path":"/api/article/category","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0623926}
+{"level":"INFO","time":"2025-08-16T21:54:10.228+0800","caller":"middleware/logger.go:36","msg":"/api/article/tags","status":200,"method":"GET","path":"/api/article/tags","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.001028}
+{"level":"INFO","time":"2025-08-16T21:54:10.250+0800","caller":"middleware/logger.go:36","msg":"/api/article/search","status":200,"method":"GET","path":"/api/article/search","query":"query=&category=&tag=&sort=&order=desc&page=1&page_size=10","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0205967}
+{"level":"INFO","time":"2025-08-16T21:54:11.466+0800","caller":"middleware/logger.go:36","msg":"/api/website/news","status":200,"method":"GET","path":"/api/website/news","query":"source=baidu","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.00441}
+{"level":"INFO","time":"2025-08-16T21:54:14.957+0800","caller":"middleware/logger.go:36","msg":"/api/website/news","status":200,"method":"GET","path":"/api/website/news","query":"source=kuaishou","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0024069}
+{"level":"INFO","time":"2025-08-16T21:54:16.155+0800","caller":"middleware/logger.go:36","msg":"/api/website/news","status":200,"method":"GET","path":"/api/website/news","query":"source=toutiao","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0026531}
+{"level":"INFO","time":"2025-08-16T21:54:47.282+0800","caller":"middleware/logger.go:36","msg":"/api/friendLink/info","status":200,"method":"GET","path":"/api/friendLink/info","query":"","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.0166401}
+{"level":"INFO","time":"2025-08-16T21:54:48.443+0800","caller":"middleware/logger.go:36","msg":"/api/website/news","status":200,"method":"GET","path":"/api/website/news","query":"source=baidu","ip":"127.0.0.1","user-agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36","errors":"","cost":0.001615}
+{"level":"INFO","time":"2025-08-16T22:00:00.002+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-16T22:00:00.0015768+08:00"]}
+{"level":"INFO","time":"2025-08-16T22:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T22:00:00.0015768+08:00","entry",1,"next","2025-08-16T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-16T22:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T22:00:00.0015768+08:00","entry",2,"next","2025-08-16T23:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-16T22:00:00.189+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-16T23:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-16T23:00:00.0009908+08:00"]}
+{"level":"INFO","time":"2025-08-16T23:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T23:00:00.0009908+08:00","entry",1,"next","2025-08-17T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-16T23:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-16T23:00:00.0009908+08:00","entry",2,"next","2025-08-17T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-16T23:00:00.216+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-17T00:00:00.006+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-17T00:00:00.0055446+08:00"]}
+{"level":"INFO","time":"2025-08-17T00:00:00.006+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-17T00:00:00.0055446+08:00","entry",1,"next","2025-08-17T01:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T00:00:00.006+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-17T00:00:00.0055446+08:00","entry",2,"next","2025-08-17T01:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T00:00:00.006+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-17T00:00:00.0055446+08:00","entry",3,"next","2025-08-18T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-17T00:00:00.199+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-17T10:22:45.549+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-17T01:00:00.0015533+08:00"]}
+{"level":"INFO","time":"2025-08-17T10:22:45.784+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-17T01:00:00.0015533+08:00","entry",1,"next","2025-08-17T02:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T10:22:45.868+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-17T01:00:00.0015533+08:00","entry",2,"next","2025-08-17T02:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-17T10:22:57.122+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"Get \"https://top.baidu.com/board?tab=realtime\": net/http: TLS handshake timeout"}
+{"level":"INFO","time":"2025-08-17T11:22:45.933+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-17T11:22:45.9325402+08:00"]}
+{"level":"INFO","time":"2025-08-17T11:22:45.934+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-17T11:22:45.9325402+08:00","entry",1,"next","2025-08-17T12:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T11:22:45.934+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-17T11:22:45.9325402+08:00","entry",2,"next","2025-08-17T12:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-17T11:22:46.145+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-17T21:48:04.642+0800","caller":"initialize/corn.go:18","msg":"start","keysAndValues":null}
+{"level":"INFO","time":"2025-08-17T21:48:04.642+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T21:48:04.6427028+08:00","entry",1,"next","2025-08-17T22:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T21:48:04.643+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T21:48:04.6427028+08:00","entry",2,"next","2025-08-17T22:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T21:48:04.643+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T21:48:04.6427028+08:00","entry",3,"next","2025-08-18T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T21:48:04.658+0800","caller":"core/server.go:25","msg":"server run success on ","address":"0.0.0.0:8180"}
+{"level":"INFO","time":"2025-08-17T21:56:11.541+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/queryTest/1","status":404,"method":"POST","path":"/api/queryTest/queryTest/1","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0}
+{"level":"INFO","time":"2025-08-17T21:56:44.583+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test/1","status":404,"method":"POST","path":"/api/queryTest/test/1","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0}
+{"level":"INFO","time":"2025-08-17T21:57:38.262+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test/1","status":200,"method":"GET","path":"/api/queryTest/test/1","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0005204}
+{"level":"INFO","time":"2025-08-17T22:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-17T22:00:00.0005313+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-17T22:00:00.0005313+08:00","entry",1,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-17T22:00:00.0005313+08:00","entry",2,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-17T22:00:00.249+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-17T22:01:23.333+0800","caller":"initialize/corn.go:18","msg":"start","keysAndValues":null}
+{"level":"INFO","time":"2025-08-17T22:01:23.334+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:01:23.3346846+08:00","entry",1,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:01:23.335+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:01:23.3346846+08:00","entry",2,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:01:23.335+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:01:23.3346846+08:00","entry",3,"next","2025-08-18T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:01:23.351+0800","caller":"core/server.go:25","msg":"server run success on ","address":"0.0.0.0:8180"}
+{"level":"ERROR","time":"2025-08-17T22:02:11.661+0800","caller":"api/queryTest.go:34","msg":"Failed to get query test:","error":"Error 1146 (42S02): Table 'blog_db.query_tests' doesn't exist"}
+{"level":"INFO","time":"2025-08-17T22:02:11.665+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test/1","status":200,"method":"GET","path":"/api/queryTest/test/1","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0833118}
+{"level":"ERROR","time":"2025-08-17T22:03:29.352+0800","caller":"api/queryTest.go:34","msg":"Failed to get query test:","error":"Error 1146 (42S02): Table 'blog_db.query_tests' doesn't exist"}
+{"level":"INFO","time":"2025-08-17T22:03:29.352+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test/1","status":200,"method":"GET","path":"/api/queryTest/test/1","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0490517}
+{"level":"ERROR","time":"2025-08-17T22:04:52.864+0800","caller":"api/queryTest.go:34","msg":"Failed to get query test:","error":"Error 1146 (42S02): Table 'blog_db.query_tests' doesn't exist"}
+{"level":"INFO","time":"2025-08-17T22:04:52.864+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test/1","status":200,"method":"GET","path":"/api/queryTest/test/1","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0585607}
+{"level":"INFO","time":"2025-08-17T22:16:05.962+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test/1","status":200,"method":"GET","path":"/api/queryTest/test/1","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.082049}
+{"level":"INFO","time":"2025-08-17T22:20:44.609+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test2","status":200,"method":"POST","path":"/api/queryTest/test2","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0459498}
+{"level":"INFO","time":"2025-08-17T22:26:21.783+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test3","status":200,"method":"POST","path":"/api/queryTest/test3","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0714889}
+{"level":"INFO","time":"2025-08-17T22:30:35.686+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test2","status":200,"method":"POST","path":"/api/queryTest/test2","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0478438}
+{"level":"INFO","time":"2025-08-17T22:31:06.558+0800","caller":"initialize/corn.go:18","msg":"start","keysAndValues":null}
+{"level":"INFO","time":"2025-08-17T22:31:06.559+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:31:06.559328+08:00","entry",1,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:31:06.559+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:31:06.559328+08:00","entry",2,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:31:06.559+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:31:06.559328+08:00","entry",3,"next","2025-08-18T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:31:06.572+0800","caller":"core/server.go:25","msg":"server run success on ","address":"0.0.0.0:8180"}
+{"level":"INFO","time":"2025-08-17T22:31:18.056+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test2","status":200,"method":"POST","path":"/api/queryTest/test2","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0041955}
+{"level":"INFO","time":"2025-08-17T22:31:30.220+0800","caller":"initialize/corn.go:18","msg":"start","keysAndValues":null}
+{"level":"INFO","time":"2025-08-17T22:31:30.220+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:31:30.2207062+08:00","entry",1,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:31:30.221+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:31:30.2207062+08:00","entry",2,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:31:30.221+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:31:30.2207062+08:00","entry",3,"next","2025-08-18T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:31:30.234+0800","caller":"core/server.go:25","msg":"server run success on ","address":"0.0.0.0:8180"}
+{"level":"INFO","time":"2025-08-17T22:31:37.381+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test2","status":200,"method":"POST","path":"/api/queryTest/test2","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.007081}
+{"level":"INFO","time":"2025-08-17T22:32:48.528+0800","caller":"initialize/corn.go:18","msg":"start","keysAndValues":null}
+{"level":"INFO","time":"2025-08-17T22:32:48.529+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:32:48.529733+08:00","entry",1,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:32:48.529+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:32:48.529733+08:00","entry",2,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:32:48.529+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:32:48.529733+08:00","entry",3,"next","2025-08-18T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:32:48.539+0800","caller":"core/server.go:25","msg":"server run success on ","address":"0.0.0.0:8180"}
+{"level":"INFO","time":"2025-08-17T22:32:53.921+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test2","status":200,"method":"POST","path":"/api/queryTest/test2","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0596499}
+{"level":"INFO","time":"2025-08-17T22:33:31.533+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test2","status":200,"method":"POST","path":"/api/queryTest/test2","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0040111}
+{"level":"INFO","time":"2025-08-17T22:38:50.689+0800","caller":"initialize/corn.go:18","msg":"start","keysAndValues":null}
+{"level":"INFO","time":"2025-08-17T22:38:50.690+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:38:50.6903721+08:00","entry",1,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:38:50.690+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:38:50.6903721+08:00","entry",2,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:38:50.690+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:38:50.6903721+08:00","entry",3,"next","2025-08-18T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:38:50.714+0800","caller":"core/server.go:25","msg":"server run success on ","address":"0.0.0.0:8180"}
+{"level":"INFO","time":"2025-08-17T22:38:57.125+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test2","status":200,"method":"POST","path":"/api/queryTest/test2","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0082588}
+{"level":"INFO","time":"2025-08-17T22:39:43.001+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test2","status":200,"method":"POST","path":"/api/queryTest/test2","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0540795}
+{"level":"INFO","time":"2025-08-17T22:39:49.369+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test3","status":200,"method":"POST","path":"/api/queryTest/test3","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.024847}
+{"level":"INFO","time":"2025-08-17T22:40:55.781+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test4","status":200,"method":"POST","path":"/api/queryTest/test4","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0767594}
+{"level":"INFO","time":"2025-08-17T22:41:04.964+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test4","status":200,"method":"POST","path":"/api/queryTest/test4","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0090275}
+{"level":"INFO","time":"2025-08-17T22:41:48.575+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test5","status":200,"method":"POST","path":"/api/queryTest/test5","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0010066}
+{"level":"INFO","time":"2025-08-17T22:43:37.518+0800","caller":"initialize/corn.go:18","msg":"start","keysAndValues":null}
+{"level":"INFO","time":"2025-08-17T22:43:37.518+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:43:37.5185952+08:00","entry",1,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:43:37.519+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:43:37.5185952+08:00","entry",2,"next","2025-08-17T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:43:37.519+0800","caller":"initialize/corn.go:18","msg":"schedule","keysAndValues":["now","2025-08-17T22:43:37.5185952+08:00","entry",3,"next","2025-08-18T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-17T22:43:37.520+0800","caller":"core/server.go:25","msg":"server run success on ","address":"0.0.0.0:8180"}
+{"level":"INFO","time":"2025-08-17T22:43:42.852+0800","caller":"middleware/logger.go:36","msg":"/api/queryTest/test5","status":200,"method":"POST","path":"/api/queryTest/test5","query":"","ip":"::1","user-agent":"PostmanRuntime-ApipostRuntime/1.1.0","errors":"","cost":0.0201233}
+{"level":"INFO","time":"2025-08-18T12:21:21.281+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-17T23:00:00.0005158+08:00"]}
+{"level":"INFO","time":"2025-08-18T12:21:21.753+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-17T23:00:00.0005158+08:00","entry",1,"next","2025-08-18T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T12:21:21.797+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-17T23:00:00.0005158+08:00","entry",2,"next","2025-08-18T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-18T12:21:34.118+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"Get \"https://top.baidu.com/board?tab=realtime\": net/http: TLS handshake timeout"}
+{"level":"INFO","time":"2025-08-18T13:21:21.835+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-18T13:21:21.8347099+08:00"]}
+{"level":"INFO","time":"2025-08-18T13:21:21.835+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T13:21:21.8347099+08:00","entry",1,"next","2025-08-18T14:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T13:21:21.835+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T13:21:21.8347099+08:00","entry",2,"next","2025-08-18T14:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T13:21:21.835+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T13:21:21.8347099+08:00","entry",3,"next","2025-08-19T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-18T13:21:22.052+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-18T14:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-18T14:00:00.0008935+08:00"]}
+{"level":"INFO","time":"2025-08-18T14:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T14:00:00.0008935+08:00","entry",1,"next","2025-08-18T15:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T14:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T14:00:00.0008935+08:00","entry",2,"next","2025-08-18T15:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-18T14:00:00.413+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-18T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-18T15:00:00.0008857+08:00"]}
+{"level":"INFO","time":"2025-08-18T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T15:00:00.0008857+08:00","entry",1,"next","2025-08-18T16:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T15:00:00.0008857+08:00","entry",2,"next","2025-08-18T16:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-18T15:00:00.198+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-18T16:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-18T16:00:00.0002774+08:00"]}
+{"level":"INFO","time":"2025-08-18T16:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T16:00:00.0002774+08:00","entry",1,"next","2025-08-18T17:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T16:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T16:00:00.0002774+08:00","entry",2,"next","2025-08-18T17:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-18T16:00:00.318+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-18T17:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-18T17:00:00.0003566+08:00"]}
+{"level":"INFO","time":"2025-08-18T17:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T17:00:00.0003566+08:00","entry",1,"next","2025-08-18T18:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T17:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T17:00:00.0003566+08:00","entry",2,"next","2025-08-18T18:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-18T17:00:00.184+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-18T18:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-18T18:00:00.000798+08:00"]}
+{"level":"INFO","time":"2025-08-18T18:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T18:00:00.000798+08:00","entry",1,"next","2025-08-18T19:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T18:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T18:00:00.000798+08:00","entry",2,"next","2025-08-18T19:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-18T18:00:00.280+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-18T19:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-18T19:00:00.0010799+08:00"]}
+{"level":"INFO","time":"2025-08-18T19:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T19:00:00.0010799+08:00","entry",1,"next","2025-08-18T20:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T19:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T19:00:00.0010799+08:00","entry",2,"next","2025-08-18T20:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-18T19:00:00.230+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-18T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-18T20:00:00.0009506+08:00"]}
+{"level":"INFO","time":"2025-08-18T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T20:00:00.0009506+08:00","entry",1,"next","2025-08-18T21:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T20:00:00.0009506+08:00","entry",2,"next","2025-08-18T21:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-18T20:00:00.194+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-18T21:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-18T21:00:00.0002416+08:00"]}
+{"level":"INFO","time":"2025-08-18T21:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T21:00:00.0002416+08:00","entry",1,"next","2025-08-18T22:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T21:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T21:00:00.0002416+08:00","entry",2,"next","2025-08-18T22:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-18T21:00:00.196+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-18T22:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-18T22:00:00.0003933+08:00"]}
+{"level":"INFO","time":"2025-08-18T22:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T22:00:00.0003933+08:00","entry",1,"next","2025-08-18T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-18T22:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T22:00:00.0003933+08:00","entry",2,"next","2025-08-18T23:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-18T22:00:00.187+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-19T12:20:26.368+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-18T23:00:00.0005158+08:00"]}
+{"level":"INFO","time":"2025-08-19T12:20:26.371+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T23:00:00.0005158+08:00","entry",1,"next","2025-08-19T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-19T12:20:26.374+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-18T23:00:00.0005158+08:00","entry",2,"next","2025-08-19T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-19T12:20:39.820+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"Get \"https://top.baidu.com/board?tab=realtime\": net/http: TLS handshake timeout"}
+{"level":"INFO","time":"2025-08-19T13:20:26.374+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-19T13:20:26.3742611+08:00"]}
+{"level":"INFO","time":"2025-08-19T13:20:26.375+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T13:20:26.3742611+08:00","entry",1,"next","2025-08-19T14:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-19T13:20:26.375+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T13:20:26.3742611+08:00","entry",2,"next","2025-08-19T14:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-19T13:20:26.375+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T13:20:26.3742611+08:00","entry",3,"next","2025-08-20T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-19T13:20:26.551+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-19T18:09:03.802+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-19T14:00:00.0012703+08:00"]}
+{"level":"INFO","time":"2025-08-19T18:09:03.861+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T14:00:00.0012703+08:00","entry",1,"next","2025-08-19T15:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-19T18:09:03.915+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T14:00:00.0012703+08:00","entry",2,"next","2025-08-19T15:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-19T18:09:17.187+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"Get \"https://top.baidu.com/board?tab=realtime\": net/http: TLS handshake timeout"}
+{"level":"INFO","time":"2025-08-19T19:09:03.941+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-19T19:09:03.9409917+08:00"]}
+{"level":"INFO","time":"2025-08-19T19:09:03.941+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T19:09:03.9409917+08:00","entry",1,"next","2025-08-19T20:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-19T19:09:03.941+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T19:09:03.9409917+08:00","entry",2,"next","2025-08-19T20:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-19T19:09:04.173+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-19T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-19T20:00:00.0011061+08:00"]}
+{"level":"INFO","time":"2025-08-19T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T20:00:00.0011061+08:00","entry",1,"next","2025-08-19T21:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-19T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T20:00:00.0011061+08:00","entry",2,"next","2025-08-19T21:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-19T20:00:00.278+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-19T21:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-19T21:00:00.0008086+08:00"]}
+{"level":"INFO","time":"2025-08-19T21:00:00.003+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T21:00:00.0008086+08:00","entry",1,"next","2025-08-19T22:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-19T21:00:00.003+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T21:00:00.0008086+08:00","entry",2,"next","2025-08-19T22:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-19T21:00:00.218+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-19T22:00:00.003+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-19T22:00:00.0030485+08:00"]}
+{"level":"INFO","time":"2025-08-19T22:00:00.003+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T22:00:00.0030485+08:00","entry",1,"next","2025-08-19T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-19T22:00:00.003+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T22:00:00.0030485+08:00","entry",2,"next","2025-08-19T23:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-19T22:00:00.234+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-19T23:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-19T23:00:00.0005707+08:00"]}
+{"level":"INFO","time":"2025-08-19T23:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T23:00:00.0005707+08:00","entry",1,"next","2025-08-20T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-19T23:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-19T23:00:00.0005707+08:00","entry",2,"next","2025-08-20T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-19T23:00:00.224+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T00:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T00:00:00.001312+08:00"]}
+{"level":"INFO","time":"2025-08-20T00:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T00:00:00.001312+08:00","entry",1,"next","2025-08-20T01:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T00:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T00:00:00.001312+08:00","entry",2,"next","2025-08-20T01:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T00:00:00.003+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T00:00:00.001312+08:00","entry",3,"next","2025-08-21T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T00:00:00.192+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T12:27:24.868+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T01:00:00.0017054+08:00"]}
+{"level":"INFO","time":"2025-08-20T12:27:24.870+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T01:00:00.0017054+08:00","entry",1,"next","2025-08-20T02:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T12:27:24.870+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T01:00:00.0017054+08:00","entry",2,"next","2025-08-20T02:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T12:27:37.874+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"Get \"https://top.baidu.com/board?tab=realtime\": EOF"}
+{"level":"INFO","time":"2025-08-20T13:27:24.868+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T13:27:24.8685685+08:00"]}
+{"level":"INFO","time":"2025-08-20T13:27:24.868+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T13:27:24.8685685+08:00","entry",1,"next","2025-08-20T14:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T13:27:24.868+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T13:27:24.8685685+08:00","entry",2,"next","2025-08-20T14:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T13:27:25.086+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T14:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T14:00:00.0007003+08:00"]}
+{"level":"INFO","time":"2025-08-20T14:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T14:00:00.0007003+08:00","entry",1,"next","2025-08-20T15:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T14:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T14:00:00.0007003+08:00","entry",2,"next","2025-08-20T15:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T14:00:00.357+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T15:00:00.0009346+08:00"]}
+{"level":"INFO","time":"2025-08-20T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T15:00:00.0009346+08:00","entry",1,"next","2025-08-20T16:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T15:00:00.0009346+08:00","entry",2,"next","2025-08-20T16:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T15:00:00.333+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T16:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T16:00:00.000823+08:00"]}
+{"level":"INFO","time":"2025-08-20T16:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T16:00:00.000823+08:00","entry",1,"next","2025-08-20T17:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T16:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T16:00:00.000823+08:00","entry",2,"next","2025-08-20T17:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T16:00:00.230+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T17:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T17:00:00.001091+08:00"]}
+{"level":"INFO","time":"2025-08-20T17:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T17:00:00.001091+08:00","entry",1,"next","2025-08-20T18:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T17:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T17:00:00.001091+08:00","entry",2,"next","2025-08-20T18:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T17:00:00.282+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T18:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T18:00:00.0009584+08:00"]}
+{"level":"INFO","time":"2025-08-20T18:00:00.003+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T18:00:00.0009584+08:00","entry",1,"next","2025-08-20T19:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T18:00:00.003+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T18:00:00.0009584+08:00","entry",2,"next","2025-08-20T19:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T18:00:00.206+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T19:00:00.003+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T19:00:00.0027974+08:00"]}
+{"level":"INFO","time":"2025-08-20T19:00:00.003+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T19:00:00.0027974+08:00","entry",1,"next","2025-08-20T20:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T19:00:00.003+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T19:00:00.0027974+08:00","entry",2,"next","2025-08-20T20:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T19:00:00.203+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T20:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T20:00:00.0004304+08:00"]}
+{"level":"INFO","time":"2025-08-20T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T20:00:00.0004304+08:00","entry",1,"next","2025-08-20T21:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T20:00:00.0004304+08:00","entry",2,"next","2025-08-20T21:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T20:00:00.204+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T21:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T21:00:00.0008088+08:00"]}
+{"level":"INFO","time":"2025-08-20T21:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T21:00:00.0008088+08:00","entry",1,"next","2025-08-20T22:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T21:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T21:00:00.0008088+08:00","entry",2,"next","2025-08-20T22:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T21:00:00.208+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T22:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T22:00:00.0008017+08:00"]}
+{"level":"INFO","time":"2025-08-20T22:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T22:00:00.0008017+08:00","entry",1,"next","2025-08-20T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T22:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T22:00:00.0008017+08:00","entry",2,"next","2025-08-20T23:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T22:00:00.335+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-20T23:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-20T23:00:00.0008802+08:00"]}
+{"level":"INFO","time":"2025-08-20T23:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T23:00:00.0008802+08:00","entry",1,"next","2025-08-21T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-20T23:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-20T23:00:00.0008802+08:00","entry",2,"next","2025-08-21T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-20T23:00:00.283+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-21T12:20:09.971+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T00:00:00.0007908+08:00"]}
+{"level":"INFO","time":"2025-08-21T12:20:10.251+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T00:00:00.0007908+08:00","entry",1,"next","2025-08-21T01:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T12:20:10.440+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T00:00:00.0007908+08:00","entry",2,"next","2025-08-21T01:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T12:20:10.501+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T00:00:00.0007908+08:00","entry",3,"next","2025-08-22T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T12:20:23.395+0800","caller":"task/enter.go:27","msg":"Failed to get calendar:","error":"Get \"https://www.rili.com.cn/rili/json/today/2025/0821.js\": net/http: TLS handshake timeout"}
+{"level":"ERROR","time":"2025-08-21T12:20:27.056+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"Get \"https://top.baidu.com/board?tab=realtime\": net/http: TLS handshake timeout"}
+{"level":"INFO","time":"2025-08-21T13:20:10.536+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T13:20:10.5352962+08:00"]}
+{"level":"INFO","time":"2025-08-21T13:20:10.536+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T13:20:10.5352962+08:00","entry",1,"next","2025-08-21T14:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T13:20:10.537+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T13:20:10.5352962+08:00","entry",2,"next","2025-08-21T14:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T13:20:10.735+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-21T14:00:00.002+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T14:00:00.0018637+08:00"]}
+{"level":"INFO","time":"2025-08-21T14:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T14:00:00.0018637+08:00","entry",1,"next","2025-08-21T15:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T14:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T14:00:00.0018637+08:00","entry",2,"next","2025-08-21T15:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T14:00:00.212+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-21T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T15:00:00.000882+08:00"]}
+{"level":"INFO","time":"2025-08-21T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T15:00:00.000882+08:00","entry",1,"next","2025-08-21T16:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T15:00:00.000882+08:00","entry",2,"next","2025-08-21T16:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T15:00:00.204+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-21T16:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T16:00:00.0005635+08:00"]}
+{"level":"INFO","time":"2025-08-21T16:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T16:00:00.0005635+08:00","entry",1,"next","2025-08-21T17:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T16:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T16:00:00.0005635+08:00","entry",2,"next","2025-08-21T17:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T16:00:00.221+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-21T17:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T17:00:00.001027+08:00"]}
+{"level":"INFO","time":"2025-08-21T17:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T17:00:00.001027+08:00","entry",1,"next","2025-08-21T18:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T17:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T17:00:00.001027+08:00","entry",2,"next","2025-08-21T18:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T17:00:00.225+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-21T18:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T18:00:00.0005378+08:00"]}
+{"level":"INFO","time":"2025-08-21T18:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T18:00:00.0005378+08:00","entry",1,"next","2025-08-21T19:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T18:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T18:00:00.0005378+08:00","entry",2,"next","2025-08-21T19:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T18:00:00.337+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-21T19:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T19:00:00.0008354+08:00"]}
+{"level":"INFO","time":"2025-08-21T19:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T19:00:00.0008354+08:00","entry",1,"next","2025-08-21T20:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T19:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T19:00:00.0008354+08:00","entry",2,"next","2025-08-21T20:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T19:00:00.218+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-21T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T20:00:00.0008547+08:00"]}
+{"level":"INFO","time":"2025-08-21T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T20:00:00.0008547+08:00","entry",1,"next","2025-08-21T21:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T20:00:00.0008547+08:00","entry",2,"next","2025-08-21T21:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T20:00:00.196+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-21T21:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T21:00:00.0005918+08:00"]}
+{"level":"INFO","time":"2025-08-21T21:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T21:00:00.0005918+08:00","entry",1,"next","2025-08-21T22:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T21:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T21:00:00.0005918+08:00","entry",2,"next","2025-08-21T22:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T21:00:00.233+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-21T22:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T22:00:00.0003704+08:00"]}
+{"level":"INFO","time":"2025-08-21T22:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T22:00:00.0003704+08:00","entry",1,"next","2025-08-21T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T22:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T22:00:00.0003704+08:00","entry",2,"next","2025-08-21T23:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T22:00:00.260+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-21T23:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-21T23:00:00.0012094+08:00"]}
+{"level":"INFO","time":"2025-08-21T23:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T23:00:00.0012094+08:00","entry",1,"next","2025-08-22T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-21T23:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-21T23:00:00.0012094+08:00","entry",2,"next","2025-08-22T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-21T23:00:00.216+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-22T12:25:24.413+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T00:00:00.001085+08:00"]}
+{"level":"INFO","time":"2025-08-22T12:25:24.456+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T00:00:00.001085+08:00","entry",1,"next","2025-08-22T01:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T12:25:24.466+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T00:00:00.001085+08:00","entry",2,"next","2025-08-22T01:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T12:25:24.732+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T00:00:00.001085+08:00","entry",3,"next","2025-08-23T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T12:25:30.816+0800","caller":"task/enter.go:27","msg":"Failed to get calendar:","error":"Get \"https://www.rili.com.cn/rili/json/today/2025/0822.js\": EOF"}
+{"level":"ERROR","time":"2025-08-22T12:25:33.864+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"Get \"https://top.baidu.com/board?tab=realtime\": EOF"}
+{"level":"INFO","time":"2025-08-22T13:25:28.413+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T13:25:28.4133245+08:00"]}
+{"level":"INFO","time":"2025-08-22T13:25:28.414+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T13:25:28.4133245+08:00","entry",1,"next","2025-08-22T14:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T13:25:28.414+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T13:25:28.4133245+08:00","entry",2,"next","2025-08-22T14:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T13:25:32.868+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-22T14:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T14:00:00.0014116+08:00"]}
+{"level":"INFO","time":"2025-08-22T14:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T14:00:00.0014116+08:00","entry",1,"next","2025-08-22T15:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T14:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T14:00:00.0014116+08:00","entry",2,"next","2025-08-22T15:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T14:00:01.627+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-22T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T15:00:00.0009198+08:00"]}
+{"level":"INFO","time":"2025-08-22T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T15:00:00.0009198+08:00","entry",1,"next","2025-08-22T16:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T15:00:00.0009198+08:00","entry",2,"next","2025-08-22T16:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T15:00:01.103+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-22T16:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T16:00:00.0005474+08:00"]}
+{"level":"INFO","time":"2025-08-22T16:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T16:00:00.0005474+08:00","entry",1,"next","2025-08-22T17:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T16:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T16:00:00.0005474+08:00","entry",2,"next","2025-08-22T17:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T16:00:00.237+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-22T17:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T17:00:00.0009831+08:00"]}
+{"level":"INFO","time":"2025-08-22T17:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T17:00:00.0009831+08:00","entry",1,"next","2025-08-22T18:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T17:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T17:00:00.0009831+08:00","entry",2,"next","2025-08-22T18:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T17:00:00.259+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-22T18:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T18:00:00.0003836+08:00"]}
+{"level":"INFO","time":"2025-08-22T18:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T18:00:00.0003836+08:00","entry",1,"next","2025-08-22T19:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T18:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T18:00:00.0003836+08:00","entry",2,"next","2025-08-22T19:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T18:00:00.193+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-22T19:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T19:00:00.0004786+08:00"]}
+{"level":"INFO","time":"2025-08-22T19:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T19:00:00.0004786+08:00","entry",1,"next","2025-08-22T20:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T19:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T19:00:00.0004786+08:00","entry",2,"next","2025-08-22T20:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T19:00:00.213+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-22T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T20:00:00.0005287+08:00"]}
+{"level":"INFO","time":"2025-08-22T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T20:00:00.0005287+08:00","entry",1,"next","2025-08-22T21:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T20:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T20:00:00.0005287+08:00","entry",2,"next","2025-08-22T21:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T20:00:00.211+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-22T21:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T21:00:00.0005032+08:00"]}
+{"level":"INFO","time":"2025-08-22T21:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T21:00:00.0005032+08:00","entry",1,"next","2025-08-22T22:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T21:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T21:00:00.0005032+08:00","entry",2,"next","2025-08-22T22:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T21:00:00.303+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-22T22:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T22:00:00.000473+08:00"]}
+{"level":"INFO","time":"2025-08-22T22:00:00.000+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T22:00:00.000473+08:00","entry",1,"next","2025-08-22T23:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T22:00:00.001+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T22:00:00.000473+08:00","entry",2,"next","2025-08-22T23:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T22:00:00.269+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-22T23:00:00.002+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-22T23:00:00.0017611+08:00"]}
+{"level":"INFO","time":"2025-08-22T23:00:00.008+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T23:00:00.0017611+08:00","entry",1,"next","2025-08-23T00:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-22T23:00:00.008+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-22T23:00:00.0017611+08:00","entry",2,"next","2025-08-23T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-22T23:00:00.554+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-23T10:50:25.228+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-23T00:00:00.0077248+08:00"]}
+{"level":"INFO","time":"2025-08-23T10:50:25.866+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T00:00:00.0077248+08:00","entry",1,"next","2025-08-23T01:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-23T10:50:26.381+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T00:00:00.0077248+08:00","entry",2,"next","2025-08-23T01:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-23T10:50:26.744+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T00:00:00.0077248+08:00","entry",3,"next","2025-08-24T00:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-23T10:50:31.920+0800","caller":"task/enter.go:27","msg":"Failed to get calendar:","error":"Get \"https://www.rili.com.cn/rili/json/today/2025/0823.js\": EOF"}
+{"level":"ERROR","time":"2025-08-23T10:50:43.677+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"Get \"https://top.baidu.com/board?tab=realtime\": net/http: TLS handshake timeout"}
+{"level":"INFO","time":"2025-08-23T11:50:24.872+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-23T11:50:24.8639756+08:00"]}
+{"level":"INFO","time":"2025-08-23T11:50:24.884+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T11:50:24.8639756+08:00","entry",1,"next","2025-08-23T12:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-23T11:50:24.918+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T11:50:24.8639756+08:00","entry",2,"next","2025-08-23T12:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-23T11:50:25.259+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-23T12:00:00.097+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-23T12:00:00.0967754+08:00"]}
+{"level":"INFO","time":"2025-08-23T12:00:00.097+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T12:00:00.0967754+08:00","entry",1,"next","2025-08-23T13:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-23T12:00:00.097+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T12:00:00.0967754+08:00","entry",2,"next","2025-08-23T13:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-23T12:00:00.460+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-23T13:00:00.000+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-23T13:00:00.00052+08:00"]}
+{"level":"INFO","time":"2025-08-23T13:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T13:00:00.00052+08:00","entry",1,"next","2025-08-23T14:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-23T13:00:00.003+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T13:00:00.00052+08:00","entry",2,"next","2025-08-23T14:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-23T13:00:00.188+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-23T14:00:00.004+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-23T14:00:00.0036832+08:00"]}
+{"level":"INFO","time":"2025-08-23T14:00:00.004+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T14:00:00.0036832+08:00","entry",1,"next","2025-08-23T15:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-23T14:00:00.004+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T14:00:00.0036832+08:00","entry",2,"next","2025-08-23T15:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-23T14:00:00.196+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-23T15:00:00.001+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-23T15:00:00.0009525+08:00"]}
+{"level":"INFO","time":"2025-08-23T15:00:00.002+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T15:00:00.0009525+08:00","entry",1,"next","2025-08-23T16:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-23T15:00:00.004+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T15:00:00.0009525+08:00","entry",2,"next","2025-08-23T16:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-23T15:00:00.340+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}
+{"level":"INFO","time":"2025-08-23T16:00:00.003+0800","caller":"initialize/corn.go:18","msg":"wake","keysAndValues":["now","2025-08-23T16:00:00.0034171+08:00"]}
+{"level":"INFO","time":"2025-08-23T16:00:00.005+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T16:00:00.0034171+08:00","entry",1,"next","2025-08-23T17:00:00+08:00"]}
+{"level":"INFO","time":"2025-08-23T16:00:00.005+0800","caller":"initialize/corn.go:18","msg":"run","keysAndValues":["now","2025-08-23T16:00:00.0034171+08:00","entry",2,"next","2025-08-23T17:00:00+08:00"]}
+{"level":"ERROR","time":"2025-08-23T16:00:00.276+0800","caller":"task/enter.go:20","msg":"Failed to get hot list:","error":"failed to get data"}

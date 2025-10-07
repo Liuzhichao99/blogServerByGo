@@ -13,6 +13,7 @@ type ApiGroup struct {
 	FeedbackApi
 	WebsiteApi
 	ConfigApi
+	QueryTestApi
 }
 
 var ApiGroupApp = new(ApiGroup)
@@ -29,3 +30,4 @@ var friendLinkService = service.ServiceGroupApp.FriendLinkService
 var feedbackService = service.ServiceGroupApp.FeedbackService
 var websiteService = service.ServiceGroupApp.WebsiteService
 var configService = service.ServiceGroupApp.ConfigService
+var queryTestService = service.ServiceGroupApp.QueryTestService

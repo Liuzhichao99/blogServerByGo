@@ -17,6 +17,7 @@ type ServiceGroup struct {
 	HotSearchService
 	CalendarService
 	ConfigService
+	QueryTestService
 }
 
 var ServiceGroupApp = new(ServiceGroup)

@@ -11,6 +11,7 @@ type RouterGroup struct {
 	FeedbackRouter
 	WebsiteRouter
 	ConfigRouter
+	QueryTestRouter
 }
 
 var RouterGroupApp = new(RouterGroup)
